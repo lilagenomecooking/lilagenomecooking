@@ -11,7 +11,7 @@ Created to capture the peaceful magic of Christmas and bring a little winter won
 ## 🌟 Preview
 
 <!-- Replace with your project preview -->
-![Christmas Wonderland Preview](video.mp4)
+![Christmas Wonderland Preview](photo.png)
 
 ---
 
